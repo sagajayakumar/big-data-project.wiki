@@ -1,10 +1,10 @@
 Jaya Kumar Saga Wiki log for big data project
 
 - Wednesday, April 20, 2022
-  Working on Ranked page class
+    Working on Ranked page class
 
 - Monday, April 18, 2022
-  Working on Ranked page class
+    Working on Ranked page class
 
 - Friday, April 15, 2022
   Working on Minimal page rank group by key
