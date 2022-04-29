@@ -1,5 +1,17 @@
 Jaya Kumar Saga Wiki log for big data project
 
+- Friday, April 29, 2022
+   - Working on Job3
+
+- Wednesday, April 27, 2022
+   - Working on Job3
+
+- Monday, April 25, 2022
+   - Working on Job2
+
+- Friday, April 22, 2022
+   - Working on Job2
+
 - Wednesday, April 20, 2022
    - Working on Ranked page class
 
